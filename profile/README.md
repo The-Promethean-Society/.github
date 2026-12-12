@@ -15,3 +15,5 @@ The Promethean Society coordinates open research, protocol engineering, and comm
 * **Canonical Portal:** [lvhllc.org](https://lvhllc.org)
 * **Knowledge Hub & White Paper:** [lvhllc.gitbook.io/lvhllc-docs](https://lvhllc.gitbook.io/lvhllc-docs)
 * **Contributor & Sweat-Equity Guide:** See our [Organization Contributing Guidelines](./CONTRIBUTING.md)
+* **Constitutional Framework (V2):** See [CONSTITUTION.md](./CONSTITUTION.md)
+* **Security Disclosures:** `security@lvhllc.org` (see [SECURITY.md](./SECURITY.md))
