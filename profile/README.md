@@ -16,4 +16,5 @@ The Promethean Society coordinates open research, protocol engineering, and comm
 * **Knowledge Hub & White Paper:** [lvhllc.gitbook.io/lvhllc-docs](https://lvhllc.gitbook.io/lvhllc-docs)
 * **Contributor & Sweat-Equity Guide:** See our [Organization Contributing Guidelines](./CONTRIBUTING.md)
 * **Constitutional Framework (V2):** See [CONSTITUTION.md](./CONSTITUTION.md)
+- **Security Architecture Spec:** [Reality-Anchored Triple-Ratcheting Security](https://github.com/The-Promethean-Society/reality-anchored-security) (v1.0 → v1.1 → v1.2 + runnable Rust reference workspace)
 * **Security Disclosures:** `security@lvhllc.org` (see [SECURITY.md](./SECURITY.md))
